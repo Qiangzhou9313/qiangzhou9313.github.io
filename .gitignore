@@ -8,3 +8,9 @@ node_modules/
 public/
 .deploy*/
 _multiconfig.yml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
