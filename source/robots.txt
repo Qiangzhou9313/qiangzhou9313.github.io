@@ -1,0 +1,13 @@
+# robots.txt
+# 允许所有搜索引擎抓取全站
+User-agent: *
+Allow: /
+
+# 显式禁止的目录（如有需要可补充）
+# Disallow: /private/
+
+# 站点地图
+Sitemap: https://qiangzhou9313.github.io/sitemap.xml
+
+# RSS 订阅
+# https://qiangzhou9313.github.io/rss2.xml

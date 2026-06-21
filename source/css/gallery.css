@@ -1,0 +1,261 @@
+/* ============================================================
+   相册页样式 (gallery)
+   - 现代化响应式网格
+   - 卡片悬停效果
+   - 适配暗色模式
+   ============================================================ */
+
+/* 顶部标题区 */
+.gallery-hero {
+  text-align: center;
+  padding: 12px 0 28px;
+  margin-bottom: 8px;
+}
+
+.gallery-hero .gallery-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: inherit;
+}
+
+.gallery-hero .gallery-subtitle {
+  margin: 0 auto;
+  max-width: 720px;
+  color: #718096;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* 网格主体：响应式自适应列数 */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin: 16px 0 32px;
+  position: relative;
+  /* 让 LightGallery 全屏遮罩高于 Fluid 固定导航栏 */
+  z-index: 1;
+}
+
+/* 单张图片卡片 */
+.gallery-item {
+  margin: 0;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* 图片容器 */
+.gallery-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #f0f2f5;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.gallery-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item:hover .gallery-image img {
+  transform: scale(1.06);
+}
+
+/* 悬停时的放大提示遮罩 */
+.gallery-zoom-hint {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.gallery-item:hover .gallery-zoom-hint {
+  opacity: 1;
+}
+
+/* 图片信息条（标题 + 下载按钮） */
+.gallery-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  gap: 8px;
+}
+
+.gallery-name {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #2c3e50;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1 1 auto;
+}
+
+.gallery-download {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: #0366d6;
+  background: rgba(3, 102, 214, 0.08);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.gallery-download:hover {
+  background: #0366d6;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* 底部使用说明 */
+.gallery-tips {
+  margin-top: 40px;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.02);
+  border-radius: 12px;
+  border-left: 4px solid #0366d6;
+}
+
+.gallery-tips h3 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  color: #2c3e50;
+}
+
+.gallery-tips ol {
+  padding-left: 20px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.gallery-tips code {
+  padding: 2px 6px;
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+.gallery-tips pre {
+  margin-top: 12px;
+  padding: 14px 16px;
+  background: #2d2d2d;
+  color: #f8f8f2;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.gallery-tips pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+/* ===== 暗色模式适配 ===== */
+html[data-user-color-scheme="dark"] .gallery-item,
+html[data-user-color-scheme="dark"] .gallery-hero {
+  background: #252d38;
+}
+
+html[data-user-color-scheme="dark"] .gallery-item {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+html[data-user-color-scheme="dark"] .gallery-item:hover {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+}
+
+html[data-user-color-scheme="dark"] .gallery-image {
+  background: #1c2230;
+}
+
+html[data-user-color-scheme="dark"] .gallery-name {
+  color: #c4c6c9;
+}
+
+html[data-user-color-scheme="dark"] .gallery-download {
+  color: #1589e9;
+  background: rgba(21, 137, 233, 0.14);
+}
+
+html[data-user-color-scheme="dark"] .gallery-download:hover {
+  background: #1589e9;
+  color: #fff;
+}
+
+html[data-user-color-scheme="dark"] .gallery-hero .gallery-subtitle {
+  color: #a7a9ad;
+}
+
+html[data-user-color-scheme="dark"] .gallery-tips {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+html[data-user-color-scheme="dark"] .gallery-tips h3 {
+  color: #c4c6c9;
+}
+
+html[data-user-color-scheme="dark"] .gallery-tips code {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== 移动端优化 ===== */
+@media (max-width: 600px) {
+  .gallery-hero .gallery-title {
+    font-size: 1.5rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+  }
+
+  .gallery-meta {
+    padding: 8px 10px;
+  }
+
+  .gallery-name {
+    font-size: 0.82rem;
+  }
+
+  .gallery-download {
+    padding: 4px 8px;
+    font-size: 0.72rem;
+  }
+}

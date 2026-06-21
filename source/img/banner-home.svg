@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgbanner-home.svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <radialGradient id="glow1banner-home.svg" cx="20%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#37c6c0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#37c6c0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2banner-home.svg" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#37c6c0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#37c6c0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridbanner-home.svg" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgbanner-home.svg)"/>
+  <rect width="1920" height="1080" fill="url(#gridbanner-home.svg)"/>
+  <rect width="1920" height="1080" fill="url(#glow1banner-home.svg)"/>
+  <rect width="1920" height="1080" fill="url(#glow2banner-home.svg)"/>
+  <g opacity="0.45">
+    <circle cx="1497.6" cy="237.6" r="130" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+    <circle cx="1497.6" cy="237.6" r="200" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="1497.6" cy="237.6" r="280" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  </g>
+  <g opacity="0.6">
+    <polygon points="153.6,842.4 384,669.6 614.4,918 307.2,993.6" fill="#ffffff" fill-opacity="0.05"/>
+    <polygon points="1190.4,950.4 1382.4,799.2 1632,993.6" fill="#ffffff" fill-opacity="0.06"/>
+  </g>
+  <text x="50%" y="48%" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, Segoe UI, Microsoft YaHei, sans-serif" font-size="84" font-weight="700" fill="#ffffff" letter-spacing="4">每日一记</text>
+  <text x="50%" y="56%" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="28" font-weight="400" fill="#ffffff" fill-opacity="0.78" letter-spacing="6">Daily Notes · Code · Life</text>
+  <line x1="806.4" y1="691.2" x2="1113.6" y2="691.2" stroke="#37c6c0" stroke-width="2" stroke-opacity="0.85"/>
+</svg>
